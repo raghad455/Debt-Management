@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c7c51ab9e95c41ee8a0010cdf3e7335f" Name="Diagram1" ZoomLevel="85">
+        <EntityTypeShape EntityType="DBDMMModel1.Debit_Suppliers" Width="1.5" PointX="3" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBDMMModel1.PaymentSuppliers" Width="1.5" PointX="0.5" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="DBDMMModel1.Debite_Customer" Width="1.5" PointX="8" PointY="1.125" />
+        <EntityTypeShape EntityType="DBDMMModel1.PyamnetCustomer" Width="1.5" PointX="8" PointY="4.25" />
+        <EntityTypeShape EntityType="DBDMMModel1.sysdiagrams" Width="1.5" PointX="0.75" PointY="7.75" />
+        <EntityTypeShape EntityType="DBDMMModel1.TB_Customers" Width="1.5" PointX="5.75" PointY="2.5" />
+        <AssociationConnector Association="DBDMMModel1.FK_Debite_Customer_TB_Customers" />
+        <AssociationConnector Association="DBDMMModel1.FK_PyamnetCustomer_TB_Customers" />
+        <EntityTypeShape EntityType="DBDMMModel1.TB_Users" Width="1.5" PointX="3.375" PointY="7.75" />
+        <EntityTypeShape EntityType="DBDMMModel1.TB_Supplier" Width="1.5" PointX="4.25" PointY="5.5" />
+        <AssociationConnector Association="DBDMMModel1.FK_Debit_Suppliers_TB_Supplier" />
+        <AssociationConnector Association="DBDMMModel1.FK_PaymentSuppliers_TB_Supplier" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="DBDMMModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Debit_Suppliers">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ID_Supplier" Type="Int32" />
+    <Property Name="SupplierName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="FullName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Debit" Type="Double" />
+    <Property Name="DateT" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="TB_Suppliers" Relationship="DBDMMModel.TB_SuppliersDebit_Suppliers" FromRole="Debit_Suppliers" ToRole="TB_Suppliers" />
+  </EntityType>
+  <EntityType Name="PaymentSuppliers">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ID_Supplier" Type="Int32" />
+    <Property Name="SupplierName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Payment" Type="Double" />
+    <Property Name="DateT" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="TB_Suppliers">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="Int32" Nullable="false" />
+    <Property Name="FullName" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Address" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Debit" Type="Double" />
+    <Property Name="DateT" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Debit_Suppliers" Relationship="DBDMMModel.TB_SuppliersDebit_Suppliers" FromRole="TB_Suppliers" ToRole="Debit_Suppliers" />
+  </EntityType>
+  <EntityContainer Name="DBDMMEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Debit_Suppliers" EntityType="Self.Debit_Suppliers" />
+    <EntitySet Name="PaymentSuppliers" EntityType="Self.PaymentSuppliers" />
+    <EntitySet Name="TB_Suppliers" EntityType="Self.TB_Suppliers" />
+    <AssociationSet Name="TB_SuppliersDebit_Suppliers" Association="DBDMMModel.TB_SuppliersDebit_Suppliers">
+      <End Role="TB_Suppliers" EntitySet="TB_Suppliers" />
+      <End Role="Debit_Suppliers" EntitySet="Debit_Suppliers" />
+    </AssociationSet>
+  </EntityContainer>
+  <Association Name="TB_SuppliersDebit_Suppliers">
+    <End Type="DBDMMModel.TB_Suppliers" Role="TB_Suppliers" Multiplicity="1" />
+    <End Type="DBDMMModel.Debit_Suppliers" Role="Debit_Suppliers" Multiplicity="*" />
+  </Association>
+</Schema>
