@@ -1,97 +1,133 @@
-# 💳 Debt Management System | نظام إدارة الديون
+# 💳 Debt Management System 
+
+![C#](https://img.shields.io/badge/Language-C%23-blue)
+![.NET](https://img.shields.io/badge/.NET-Framework-purple)
+![DevExpress](https://img.shields.io/badge/UI-DevExpress-orange)
 
 ---
 
-## 📝 Description
-A Debt Management System developed using C# and Windows Forms with DevExpress UI components.  
-The system helps manage customer and supplier debts in an organized and efficient way.
-
-## 📝 الوصف
-نظام إدارة ديون تم تطويره باستخدام C# و Windows Forms مع استخدام DevExpress لتحسين واجهة المستخدم، ويهدف إلى تنظيم وإدارة ديون العملاء والموردين بسهولة.
+## 📌 Overview 
+A professional **Debt Management System** built using **C# Windows Forms with DevExpress UI**.  
+The system is designed to efficiently manage customer and supplier debts, track transactions, and provide reports in an organized way.
 
 ---
 
-## ⚙️ Technologies Used | التقنيات المستخدمة
-- C#
-- Windows Forms
-- DevExpress
-- .NET Framework
+## ✨ Features 
+
+### 👤 Customers Management
+- Add new customers  
+- View customer details  
+- Track customer debts  
+- Manage customer transactions  
+
+### 🏢 Suppliers Management 
+- Add new suppliers  
+- View supplier details  
+- Track supplier debts  
+- Manage supplier transactions  
+
+### 💰 Debt Management 
+- Record debit & credit operations  
+- Track all financial transactions  
+- Organized debt history per customer/supplier  
+
+### 👥 Users System 
+- Login authentication system  
+- Add and manage users  
+- Secure access control  
+
+### 📊 Reports 
+- Customer reports  
+- Supplier reports  
+- Financial summaries  
+
+### 📈 Analysis 
+- Data analysis dashboard  
+- Financial insights page  
 
 ---
 
-## ✨ Features | المميزات
-
-### 👤 Customers Management | إدارة العملاء
-- Add new customers | إضافة عميل جديد  
-- View customers data | عرض بيانات العملاء  
-- Manage customer debts | إدارة ديون العملاء  
-
-### 🏢 Suppliers Management | إدارة الموردين
-- Add new suppliers | إضافة مورد جديد  
-- View suppliers data | عرض بيانات الموردين  
-- Manage supplier debts | إدارة ديون الموردين  
-
-### 💰 Debts Management | إدارة الديون
-- Track all debt transactions | تتبع عمليات الديون  
-- Record debit operations | تسجيل العمليات  
-
-### 👥 Users Management | إدارة المستخدمين
-- Add users | إضافة مستخدمين  
-- Login system | نظام تسجيل دخول  
-
-### 📊 Reports | التقارير
-- Customer reports | تقارير العملاء  
-- Supplier reports | تقارير الموردين  
-
-### 📈 Analysis | التحليلات
-- Data analysis page | صفحة تحليل البيانات  
+## 🛠️ Technologies Used 
+- C#  
+- Windows Forms  
+- DevExpress UI  
+- .NET Framework  
 
 ---
 
-## 📂 Project Structure | هيكلة المشروع
+## 📂 Project Structure 
 
-### 🔹 Add Pages
-- Add Customer  
-- Add Supplier  
-- Add Users  
-- Add Debit Customer  
-- Add Debit Supplier  
-
-### 🔹 Main Pages
-- Home Page  
-- Customer Page  
-- Supplier Page  
-- Users Page  
-- Analysis Page  
-- Reports Page  
-
-### 🔹 Reports
-- Customer Report  
-- Supplier Report  
+### 🏠 Main Pages 
+- Page_Home.cs  
+- Page_Customer.cs  
+- Page_Suppliers.cs  
+- Page_Users.cs  
+- AnalysisPage.cs  
+- ReportPage.cs  
 
 ---
 
-## ▶️ How to Run | طريقة التشغيل
-1. Open the project using Visual Studio  
-2. Make sure .NET Framework is installed  
-3. Install DevExpress components  
-4. Run the project  
-5. Login to the system  
+### ➕ Add Pages 
+- Add_Customer.cs  
+- Add_Supplier.cs  
+- Add_Users.cs  
+- Add_DebitCustomer.cs  
+- Add_DebitSupplier.cs  
 
 ---
 
-## 🔐 Login | تسجيل الدخول
-The system includes a login interface for user authentication.  
-النظام يحتوي على واجهة تسجيل دخول للتحكم بالمستخدمين.
+### 📊 Reports 
+- CustomerReport.cs  
+- SupplierReport.cs  
 
 ---
 
-## 👩‍💻 Developer | المطورة
-Developed by: Raghad hussein
+### 🔐 Login System 
+- FRM_UserLogin.cs  
 
 ---
 
-## 📌 Future Improvements | تطويرات مستقبلية
-- Add SQL Server database  
-- Improve user permissions  
-- Enhance UI using DevExpress
+### 📜 Logs 
+- Log_Customer.cs  
+- Log_Supplier.cs  
+
+---
+
+## ▶️ How to Run 
+1. Open project in **Visual Studio**  
+2. Ensure **.NET Framework** is installed  
+3. Install **DevExpress components**  
+4. Build the solution  
+5. Run the project  
+6. Login to access the system  
+
+---
+
+## 🔐 Authentication 
+The system includes a secure login form to control access and protect data.
+
+---
+
+## 👩‍💻 Developer 
+Developed by: **Raghad**
+
+---
+
+## 🚀 Future Improvements 
+- Add SQL Server database integration  
+- Improve UI/UX design  
+- Add role-based permissions  
+- Enhance reporting system  
+- Cloud backup system  
+
+---
+
+## ⭐ Notes 
+- Make sure DevExpress is installed correctly  
+- Check project references before running  
+- Ensure all forms are connected properly  
+
+---
+
+## 💙 Thank You!
+If you like this project, don't forget to ⭐ star the repository
